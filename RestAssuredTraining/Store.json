@@ -1,0 +1,36 @@
+{
+  "Market":[
+  {
+    "Name": "Kamal",
+    "Age" : "27",
+    "Shopping details" : [
+      {
+        "Grocery" : "Daily Shops",
+        "Clothing" : "Damin"
+      },
+      {
+        "Grocery1" : "Namkeen",
+        "Clothing2" : "Levis"
+      }
+    ],
+    "Contact" : "9557373434",
+    "email" : "nikkysaini1998@gmail.com"
+  },
+    {
+      "Name": "Mukul",
+      "Age" : "26",
+      "Shopping details" : [
+        {
+          "Grocery" : "Daily Sampoos",
+          "Clothing" : "RedTapes"
+        },
+        {
+          "Grocery1" : "Biscuit",
+          "Clothing2" : "Allon"
+        }
+      ],
+      "Contact" : "9719533550",
+      "email" : "mukulsaini1999@gmail.com"
+    }
+  ]
+}
